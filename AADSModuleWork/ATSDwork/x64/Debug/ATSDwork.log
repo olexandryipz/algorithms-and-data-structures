@@ -1,0 +1,5 @@
+﻿  ATSDwork.cpp
+C:\Users\Oleksandr\OneDrive\Рабочий стол\ATSDwork\ATSDwork\ATSDwork.cpp(8,11): warning C4267: 'initializing': conversion from 'size_t' to 'int', possible loss of data
+C:\Users\Oleksandr\OneDrive\Рабочий стол\ATSDwork\ATSDwork\ATSDwork.cpp(25,11): warning C4267: 'initializing': conversion from 'size_t' to 'int', possible loss of data
+C:\Users\Oleksandr\OneDrive\Рабочий стол\ATSDwork\ATSDwork\ATSDwork.cpp(26,11): warning C4267: 'initializing': conversion from 'size_t' to 'int', possible loss of data
+  ATSDwork.vcxproj -> C:\Users\Oleksandr\OneDrive\Рабочий стол\ATSDwork\x64\Debug\ATSDwork.exe
